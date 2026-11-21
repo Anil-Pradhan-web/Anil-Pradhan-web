@@ -43,7 +43,7 @@
 
 ## Social Links
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anilpradhan9644@gmail.com)
+Email-anilpradhan9644@gmail.com
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-anil.vercel.app)
 [![Blog](https://img.shields.io/badge/Blog-292929?style=for-the-badge&logo=hashnode&logoColor=white)](https://my-portfolio-anil.vercel.app/blog)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anil-pradhan543/)
