@@ -45,15 +45,9 @@ Email: anilpradhan9644@gmail.com
 
 ## Social Links
 
-<p align="left">
-  <a href="https://my-portfolio-anil.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://my-portfolio-anil.vercel.app/blog"><img src="https://img.shields.io/badge/Blog-292929?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/anil-pradhan543/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://my-portfolio-anil.vercel.app/Anil_Pradhan_resume.pdf"><img src="https://img.shields.io/badge/Résumé-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Résumé" /></a>
-  <a href="https://leetcode.com/u/Anil_Pradhan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.geeksforgeeks.org/user/anilpradhan543/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/profile/anilpradhan9644"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-</p>
+- Portfolio: https://my-portfolio-anil.vercel.app
+- LeetCode: https://leetcode.com/u/Anil_Pradhan/
+- Blogs: https://my-portfolio-anil.vercel.app/blog
 
 <br/><br/>
 
