@@ -1,7 +1,5 @@
 # Anil Pradhan
 
-### Working mainly in Backend and AI
-
 Email: anilpradhan9644@gmail.com
 
 ---
@@ -43,11 +41,6 @@ Email: anilpradhan9644@gmail.com
 
 ---
 
-## Social Links
-
-- Portfolio: https://my-portfolio-anil.vercel.app
-- LeetCode: https://leetcode.com/u/Anil_Pradhan/
-- Blogs: https://my-portfolio-anil.vercel.app/blog
 
 <br/><br/>
 
