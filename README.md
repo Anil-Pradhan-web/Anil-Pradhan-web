@@ -31,6 +31,20 @@ Email: anilpradhan9644@gmail.com
 
 ---
 
+## 🏆 Contributor
+
+<p align="center">
+  <a href="./assets/certificates/swoc-season7-contributor.png">
+    <img src="./assets/badges/swoc-season7-badge.svg" alt="SWOC Season 7 Contributor Badge" width="170" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="./assets/certificates/hacktoberfest-2026-completionist.png">
+    <img src="./assets/badges/hacktoberfest-2026-badge.svg" alt="Hacktoberfest 2026 Completionist Badge" width="170" />
+  </a>
+</p>
+
+---
+
 ## GitHub Stats
 
 <p align="center">
