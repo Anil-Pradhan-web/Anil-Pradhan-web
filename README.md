@@ -72,9 +72,6 @@ Email: anilpradhan9644@gmail.com
   <a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" height="28"/>
   </a>
-  <a href="https://www.radix-ui.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" height="28"/>
-  </a>
 </p>
 
 ### AI & Machine Learning
