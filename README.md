@@ -22,7 +22,7 @@ Email: anilpradhan9644@gmail.com
 
 ### AI & Machine Learning
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,colab&theme=dark" alt="AI and Machine Learning" />
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="AI and Machine Learning" />
 </p>
 
 ### DevOps, Testing & Tools
