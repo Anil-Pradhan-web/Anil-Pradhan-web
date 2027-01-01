@@ -12,7 +12,7 @@ Email: anilpradhan9644@gmail.com
 
 ### Backend & Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite,redis,firebase&theme=dark" alt="Backend and Databases" />
+  <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mongodb,mysql,sqlite,redis,firebase&theme=dark" alt="Backend and Databases" />
 </p>
 
 ### Frontend & UI
@@ -22,12 +22,12 @@ Email: anilpradhan9644@gmail.com
 
 ### AI & Machine Learning
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="AI and Machine Learning" />
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,colab&theme=dark" alt="AI and Machine Learning" />
 </p>
 
 ### DevOps, Testing & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman,maven&theme=dark" alt="DevOps and Tools" />
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman,maven,gcp&theme=dark" alt="DevOps and Tools" />
 </p>
 
 ### Desktop & Graphics
